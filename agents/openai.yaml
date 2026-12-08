@@ -1,0 +1,6 @@
+interface:
+  display_name: "Next Study"
+  short_description: "从一篇或多篇论文找到自己的研究方向，为假设指定数据并用小实验推进"
+  default_prompt: "用 $next-study 基于我读过的论文提出一条自己的研究路线，说明每条假设需要什么数据，以及先做哪个检验。"
+policy:
+  allow_implicit_invocation: false
